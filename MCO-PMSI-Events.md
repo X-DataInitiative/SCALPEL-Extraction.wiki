@@ -33,8 +33,8 @@ Values are coded in [CIM](https://documentation-snds.health-data-hub.fr/glossair
 The __weight__ is a decimal with the following form __A.B__ with the following meaning:
 1. A=ENT_MOD from MCO_B. Possible values are:
 - 0 - Transfer for ou after an act.
-- 6 – Patient came from the another hospital in the same geographic unit.
-- 7 – Patient came from the another hospital from a different geographic unit.
+- 6 – Patient came from another hospital in the same geographic unit.
+- 7 – Patient came from another hospital from a different geographic unit.
 - 8 – Home.
 2. B=ENT_PRV from MCO_B, when possible.
 - 1 - Short stay from MCO.
