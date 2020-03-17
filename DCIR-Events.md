@@ -33,7 +33,7 @@ Here how to get them from DCIR.
 ## [Drug Delivery in DCIR](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/acts/DcirMedicalActExtractor.scala#L78)
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
-| Mapping               | NUM_ENQ from ER_PRS_F| drug_purchase|prescription id|drug id| 1.0 (non used)|EXE_SOI_DTD from ER_PRS_F| null(non used)
+| Mapping               | NUM_ENQ from ER_PRS_F| drug_purchase|prescription id|drug id| 1.0 for small box, 2.0 for big box|EXE_SOI_DTD from ER_PRS_F| null(non used)
 
 #### Prescription ID
 The prescription ID is the hash of the concactenation of (FLX_DIS_DTD,FLX_TRT_DTD,FLX_EMT_TYP,FLX_EMT_NUM,FLX_EMT_ORD,ORG_CLE_NUM,DCT_ORD_NUM) all from ER_PRS_F.
@@ -48,3 +48,25 @@ The drug id depends on the level pass in the [DrugConfig](https://github.com/X-D
 The CIP13 is directly available. For the molecules level, a special IR_PHA_R with a `molecules` column defined. One is [available here](https://github.com/X-DataInitiative/SCALPEL-Flattening/blob/develop/src/main/resources/IR_PHA_R/IR_PHA_R_With_Molecules_Combination.csv).
 
 For Pharmaceutical and Therapeutic level, you must define a [DrugClassConfig](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/drugs/classification/DrugClassConfig.scala) of interest for you. Here is an example of [antidepressants](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/drugs/classification/families/Antidepresseurs.scala)
+
+## NGAP acts
+[NGAP](https://fr.wikipedia.org/wiki/Nomenclature_g%C3%A9n%C3%A9rale_des_actes_professionnels) stands for nomenclature générale des actes professionnels, a codification largely replaced by CCAM, but still used by some medical practionners especially in the liberal sector.
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | NUM_ENQ from ER_PRS_F| ngap_act|Same as CCAM act|look below| 1.0 (non used)|EXE_SOI_DTD from ER_PRS_F| null(non used)
+
+### Value of NGAP acts
+String concatenation of the following, in that order, seperated by `_`:
+1. PRS_NAT_REF from ER_PRS_F.
+2. PRS_NAT_CB2 from IR_NAT_V.
+3. PRS_ACT_CFT from ER_PRS_F.
+
+## Practitioner Claim Speciality
+Get the speciality of the practionner for the delivered act.
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | NUM_ENQ from ER_PRS_F| medical_practitioner_claim|PFS_EXE_NUM from ER_PRS_F|PSE_SPE_COD from ER_PRS_F| 1.0 (non used)|EXE_SOI_DTD from ER_PRS_F, or FLX_DIS_DTD from ER_PRS_F if previous is null| null(non used)
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | NUM_ENQ from ER_PRS_F| non_medical_practitioner_claim|PFS_EXE_NUM from ER_PRS_F|PSE_ACT_NAT from ER_PRS_F| 1.0 (non used)|EXE_SOI_DTD from ER_PRS_F, or FLX_DIS_DTD from ER_PRS_F if previous is null| null(non used)
