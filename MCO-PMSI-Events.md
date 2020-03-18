@@ -1,5 +1,5 @@
 # PMSI-MCO Events
-This table describes the Event MedicalAct that is extracted from PMSI-MCO table in SNDS. The link redirects to the implementation of the Extractor. You can call that Extractor to get the Event.
+The following describes all the available to extractions Events from PMSI-MCO table in SNDS. The link in the title redirects to the implementation of the Extractor. You can call that Extractor to get the Event.
 
 ## [CCAM Act during Hospital MCO stay](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/acts/McoActExtractor.scala)
 Values are coded in [CCAM](https://documentation-snds.health-data-hub.fr/glossaire/ccam.html) coding system.
@@ -33,8 +33,8 @@ Values are coded in [CIM](https://documentation-snds.health-data-hub.fr/glossair
 The __weight__ is a decimal with the following form __A.B__ with the following meaning:
 1. A=ENT_MOD from MCO_B. Possible values are:
 - 0 - Transfer for ou after an act.
-- 6 – Patient came from another hospital in the same geographic unit.
-- 7 – Patient came from another hospital from a different geographic unit.
+- 6 – Patient came from the another hospital in the same geographic unit.
+- 7 – Patient came from the another hospital from a different geographic unit.
 - 8 – Home.
 2. B=ENT_PRV from MCO_B, when possible.
 - 1 - Short stay from MCO.

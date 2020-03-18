@@ -49,7 +49,7 @@ The CIP13 is directly available. For the molecules level, a special IR_PHA_R wit
 
 For Pharmaceutical and Therapeutic level, you must define a [DrugClassConfig](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/drugs/classification/DrugClassConfig.scala) of interest for you. Here is an example of [antidepressants](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/drugs/classification/families/Antidepresseurs.scala)
 
-## NGAP acts
+## NGAP acts(https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/ngapacts/DcirNgapActExtractor.scala#L10)
 [NGAP](https://fr.wikipedia.org/wiki/Nomenclature_g%C3%A9n%C3%A9rale_des_actes_professionnels) stands for nomenclature générale des actes professionnels, a codification largely replaced by CCAM, but still used by some medical practionners especially in the liberal sector.
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
@@ -63,10 +63,12 @@ String concatenation of the following, in that order, seperated by `_`:
 
 ## Practitioner Claim Speciality
 Get the speciality of the practionner for the delivered act.
+### [Medical practionner](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/b197f52429a561ca1450b5765e60d349a332cd2c/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/prestations/PractitionerClaimSpecialityExtractor.scala#L19)
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
 | Mapping               | NUM_ENQ from ER_PRS_F| medical_practitioner_claim|PFS_EXE_NUM from ER_PRS_F|PSE_SPE_COD from ER_PRS_F| 1.0 (non used)|EXE_SOI_DTD from ER_PRS_F, or FLX_DIS_DTD from ER_PRS_F if previous is null| null(non used)
 
+### [Non medical practionner](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/prestations/PractitionerClaimSpecialityExtractor.scala#L48)
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
 | Mapping               | NUM_ENQ from ER_PRS_F| non_medical_practitioner_claim|PFS_EXE_NUM from ER_PRS_F|PSE_ACT_NAT from ER_PRS_F| 1.0 (non used)|EXE_SOI_DTD from ER_PRS_F, or FLX_DIS_DTD from ER_PRS_F if previous is null| null(non used)
