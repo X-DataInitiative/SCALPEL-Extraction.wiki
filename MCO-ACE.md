@@ -47,3 +47,10 @@ Extracts NGAP listed in MCO FBSTC. MCO FBSTC inform about hospital services. Loo
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
 | Mapping               | NUM_ENQ from MCO_CSTC| mco_ce__fcstc_practitioner_claim| Concatenation of ETA_NUM+SEQ_NUM+year from MCO_CSTC|EXE_SPE from MCO_CE_FCTSC| 1.0 (non used)|EXE_SOI_DTD from MCO_CSTC| null(non used)
+
+## [Emergency visit in MCO-Ce](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/hospitalstays/McoceEmergenciesExtractor.scala#L10)
+
+Extracts emergency visits in MCO_CE_FBSTC. Keeps only rows where `ACT_COD` from `MCO_FBSTC` starts with `ATU`.
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | NUM_ENQ from MCO_CSTC| mco_ce_emergency| Concatenation of ETA_NUM+SEQ_NUM+year from MCO_CSTC|null(not used)| 1.0 (non used)|EXE_SOI_DTD from MCO_CSTC| EXE_SOI_DTF from MCO_CSTC
