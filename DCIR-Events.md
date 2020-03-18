@@ -49,7 +49,7 @@ The CIP13 is directly available. For the molecules level, a special IR_PHA_R wit
 
 For Pharmaceutical and Therapeutic level, you must define a [DrugClassConfig](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/drugs/classification/DrugClassConfig.scala) of interest for you. Here is an example of [antidepressants](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/drugs/classification/families/Antidepresseurs.scala)
 
-## NGAP acts(https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/ngapacts/DcirNgapActExtractor.scala#L10)
+## [NGAP acts](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/ngapacts/DcirNgapActExtractor.scala#L10)
 [NGAP](https://fr.wikipedia.org/wiki/Nomenclature_g%C3%A9n%C3%A9rale_des_actes_professionnels) stands for nomenclature générale des actes professionnels, a codification largely replaced by CCAM, but still used by some medical practionners especially in the liberal sector.
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
