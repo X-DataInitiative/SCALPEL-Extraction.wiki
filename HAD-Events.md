@@ -1,7 +1,7 @@
 # PMSI-HAD Events
 The following describes all the available to extractions Events from PMSI-HAD table in SNDS. The link in the title redirects to the implementation of the Extractor. You can call that Extractor to get the Event.
 
-## [CCAM Act during a HAD dispensation](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/acts/SsrActExtractor.scala#L7)
+## [CCAM Act during a HAD dispensation](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/acts/HadActExtractor.scala#L7)
 Values are coded in [CCAM](https://documentation-snds.health-data-hub.fr/glossaire/ccam.html) coding system.
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
@@ -13,7 +13,7 @@ Values are coded in [CIM](https://documentation-snds.health-data-hub.fr/glossair
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
 | Mapping               | NUM_ENQ from HAD_C| had_main_diagnosis| Concatenation of ETA_NUM_EPMSI, RHAD_NUM, and year from HAD_C|DGN_PAL from HAD_B| 1.0 (non used)|EXE_SOI_DTD from HAD_C| null(non used)
 
-## [Associated diagnosis during a HAD stay](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/diagnoses/SsrDiagnosisExtractor.scala#L11)
+## [Associated diagnosis during a HAD stay](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/diagnoses/HadDiagnosisExtractor.scala#L11)
 Values are coded in [CIM](https://documentation-snds.health-data-hub.fr/glossaire/cim.html)-10 coding system.
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
