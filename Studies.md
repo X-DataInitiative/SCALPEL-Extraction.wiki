@@ -122,7 +122,7 @@ class DrugExtractor(drugConfig: DrugConfig) extends Extractor[Drug] {
 
 ```
 
-and some methods as well use `Transformer` to create `Event`([Events](Events.md)), for instance `computeOutcomes` 
+and some methods as well use `Transformer` to create `Event`([Events](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Events)), for instance `computeOutcomes` 
 extract data from sources and later if condition is true, transform them into `Outcome`'s  `Event` type.
 
 ```
