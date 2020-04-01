@@ -32,7 +32,7 @@ that retrieves the data and filters it if necessary.
       None
     }
 ```
-The above method call a class used as extractor's wrap.
+The above method call a class used as `Extractor`'s wrap.
 ```
 //DrugExtractor's wrap
 class DrugsExtractor(drugConfig: DrugConfig) {
