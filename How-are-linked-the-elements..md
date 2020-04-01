@@ -44,7 +44,7 @@ class DrugsExtractor(drugConfig: DrugConfig) {
 
 ```
 
-In this example DrugExtractor extract from dcir and irphar sources these columns 
+In this example `DrugExtractor` extract from the sources dcir and irphar  these columns 
 
 `patientID`,
 `CIP13`,
