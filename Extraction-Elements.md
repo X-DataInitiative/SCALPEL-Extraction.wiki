@@ -1,4 +1,4 @@
-In this section we explain all kind of elements inside Scalpel/Extraction, these elements are explained individually with a documentation that linked all.
+In this section we explain all kind of elements inside Scalpel/Extraction, these elements are explained individually.
 ## Content of the section
 - [EXTRACTORS](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Extractors)
 - [Events](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Events)
