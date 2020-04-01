@@ -4,4 +4,4 @@ In this section we explain all kind of elements inside Scalpel/Extraction, these
 - [Events](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Events)
 - [Transformer](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Transformer)
 - [Studies](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Studies)
-- [How are linked](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/How-are-linked-the-elements)
+- [How are linked](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/How-are-linked-the-elements.)
