@@ -8,7 +8,7 @@ This configuration file control the behaviour of the `Transformer` through its m
 
 
 `transform` is the main and the unique public available method of `Transformer`, this method accepts one or several datasets  as input
- and after the application of the transformation logic, returns a dataset of type `Event`([Events](Events.md)) with a new `category`.
+ and after the application of the transformation logic, returns a dataset of type `Event`([Events](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Events)) with a new `category`.
  
  If we take as an example [ExposureTransformer](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/master/src/main/scala/fr/polytechnique/cmap/cnam/etl/transformers/exposures/ExposureTransformer.scala),
  we pass an instance of the class [ExposuresTransformerConfig](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/master/src/main/scala/fr/polytechnique/cmap/cnam/etl/transformers/exposures/ExposuresTransformerConfig.scala)
