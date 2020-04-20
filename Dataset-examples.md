@@ -1,6 +1,6 @@
 # Raw data
 
-This is dcir data
+This is dcir raw data.
 ```
 +-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-------+-----------+-------+-------+-----------+-----------+-----------+-----------+-------+---------------+-----------+-------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+----+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+
 |DCT_ORD_NUM|FLX_DIS_DTD|FLX_EMT_NUM|FLX_EMT_ORD|FLX_EMT_TYP|FLX_TRT_DTD|ORG_CLE_NUM|PRS_ORD_NUM|REM_TYP_AFF|ORB_BSE_NUM|ORL_BSE_NUM|ACC_TIE_IND|BEN_ACS_TOP|BEN_AMA_COD|BEN_CDI_NIR|BEN_CMU_CAT|BEN_CMU_ORG|BEN_CMU_TOP|BEN_CTA_TYP|BEN_EHP_TOP|BEN_IAT_CAT|BEN_NAI_ANN|NUM_ENQ   |BEN_PAI_CMU|BEN_QAF_COD|BEN_RES_COM|BEN_RES_DPT|BEN_RNG_GEM|BEN_SEX_COD|BSE_FJH_TYP|BSE_PRS_NAT|BSE_REM_BSE|BSE_REM_MNT|BSE_REM_PRU|BSE_REM_SGN|CPL_AFF_COD|CPL_ANO_COD|CPL_FJH_TYP|CPL_MAJ_TOP|CPL_PRS_NAT|CPL_REM_BSE|CPL_REM_MNT|CPL_REM_PRU|CPL_REM_SGN|DPN_QLF|DRG_AFF_NAT|DRG_MOD|DRG_NAT|ETB_PRE_FIN|EXE_CTX_BEN|EXE_CTX_PFS|EXE_LIE_COD|EXO_MTF|IJR_EMP_NUM    |IJR_RVL_NAT|MTM_NAT|PFS_EXE_NUM|PFS_PRE_NUM|PRE_IND_PEL|PRE_REN_COD|PRS_ACT_CFT|PRS_ACT_COG|PRS_ACT_NBR|PRS_ACT_QTE|PRS_CRD_OPT|PRS_DEP_MNT|PRS_DIS_PRE|PRS_DPN_QLP|PRS_ETA_RAC|PRS_GRS_DTD|PRS_MTT_NUM|PRS_NAT_REF|PRS_OPS_TRF|PRS_PAI_MNT|PRS_PDS_QCP|PRS_PDS_QTP|PRS_PPF_COD|PRS_PRE_MTT|PRS_REF_KIN|PRS_REJ_TOP|PRS_TOP_ENP|PRS_TYP_KIN|PSE_ACT_NAT|PSE_CNV_COD|PSE_REF_ADH|PSE_SPE_COD|PSE_STJ_COD|PSP_ACT_NAT|PSP_CNV_COD|PSP_PPS_NUM|PSP_REF_ADH|PSP_SPE_COD|PSP_STJ_COD|PSP_SVI_PPS|RGM_COD|RGM_GRG_COD|RGO_ASU_NAT|RGO_ENV_TYP|RGO_FTA_COD|RGO_MIN_TAU|RGO_MOD_MNT|RGO_REM_TAU|RGO_THE_TAU|ORG_CLE_NEW|ORG_AFF_BEN|PRS_DRA_AME|BEN_DCD_AME|BEN_DCD_DTE|EXE_SOI_AMD|EXE_SOI_DTD|EXE_SOI_AMF|EXE_SOI_DTF|PRE_PRE_AMD|PRE_PRE_DTD|PRS_HOS_AMD|PRS_HOS_DTD|key |ER_PHA_F.PHA_ACT_PRU|ER_PHA_F.PHA_ACT_QSN|ER_PHA_F.PHA_CPA_PCP|ER_PHA_F.PHA_DEC_PRU|ER_PHA_F.PHA_DEC_QSU|ER_PHA_F.PHA_DEC_TOP|ER_PHA_F.PHA_IDE_CPL|ER_PHA_F.PHA_MOD_PRN|ER_PHA_F.PHA_ORD_NUM|ER_PHA_F.PHA_PRS_C13|ER_PHA_F.PHA_PRS_IDE|ER_PHA_F.PHA_SEQ_RNV|ER_PHA_F.PHA_SUB_MTF|ER_PHA_F.ORG_CLE_NEW|ER_CAM_F.CAM_ACT_COD|ER_CAM_F.CAM_ACT_PRU|ER_CAM_F.CAM_ASS_COD|ER_CAM_F.CAM_CAB_IND|ER_CAM_F.CAM_DOC_EXT|ER_CAM_F.CAM_GRI_TAR|ER_CAM_F.CAM_MI1_MNT|ER_CAM_F.CAM_MI2_MNT|ER_CAM_F.CAM_MI3_MNT|ER_CAM_F.CAM_MI4_MNT|ER_CAM_F.CAM_MM1_MNT|ER_CAM_F.CAM_MM2_MNT|ER_CAM_F.CAM_MM3_MNT|ER_CAM_F.CAM_MM4_MNT|ER_CAM_F.CAM_MOD_COD|ER_CAM_F.CAM_MPU_MNT|ER_CAM_F.CAM_NRM_MNT|ER_CAM_F.CAM_ORD_NUM|ER_CAM_F.CAM_PRS_IDE|ER_CAM_F.CAM_QUA_DEN|ER_CAM_F.CAM_RED_MNT|ER_CAM_F.CAM_REM_BSE|ER_CAM_F.CAM_REM_COD|ER_CAM_F.CAM_SUP_MNT|ER_CAM_F.CAM_TRT_PHA|ER_CAM_F.ORG_CLE_NEW|
@@ -16,7 +16,7 @@ This is dcir data
 ```
 
 # Extractor
-Here it's MCO data
+Here it's MCO raw data.
 ```
 +--------+--------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+----------+-------+------------+----------+----------+----+-------------+-------------+-------------+-------------+-----------------+-------------+-----------------+-------------+-----------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-----------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-----------------+--------------------+--------------------+--------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+------------------+-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-----------------+-----------------+-----------------+----------------+-----------------+-------------+------------------+------------------+------------------+------------------+------------------+-------------+-------------+-------------+--------------+--------------+--------------+
 |ETA_NUM |RSA_NUM |DAT_RET|FHO_RET|NAI_RET|NIR_RET|PMS_RET|SEJ_NUM|SEJ_RET|SEX_RET|SOR_ANN|SOR_MOI|NUM_ENQ   |FOR_NUM|VID_HOSP_FOR|ENT_DAT   |SOR_DAT   |key |MCO_A.ACV_ACT|MCO_A.ANP_ACT|MCO_A.CDC_ACT|MCO_A.DOC_ACT|MCO_A.ENT_DAT_DEL|MCO_A.MOD_ACT|MCO_A.NBR_EXE_ACT|MCO_A.PHA_ACT|MCO_A.REM_EXP_ACT|MCO_A.RSS_NUM|MCO_A.RUM_SEQ|MCO_B.BDI_DEP|MCO_B.BDI_COD|MCO_B.AGE_ANN|MCO_B.AGE_JOU|MCO_B.BEB_SEJ|MCO_B.BEH_NBJ|MCO_B.CAI_SUP_NBR|MCO_B.COD_IGS|MCO_B.COD_SEX|MCO_B.DGN_PAL|MCO_B.DGN_REL|MCO_B.DLY_ACT|MCO_B.ENT_MOD|MCO_B.ENT_PRV|MCO_B.ETE_GHS_NUM|MCO_B.GHM_24705Z_ACT|MCO_B.GHM_24706Z_ACT|MCO_B.GHM_24707Z_ACT|MCO_B.GHS_NUM|MCO_B.GRC_GHM|MCO_B.GRC_RET|MCO_B.GRC_VER|MCO_B.GRG_GHM|MCO_B.GRG_RET|MCO_B.GRG_VER|MCO_B.NBR_ACT|MCO_B.NBR_DGN|MCO_B.NBR_RUM|MCO_B.NBR_SEA|MCO_B.NBR_SEA_SROS|MCO_B.NBR_SUP_NN1|MCO_B.NBR_SUP_NN2|MCO_B.NBR_SUP_NN3|MCO_B.NBR_SUP_REA|MCO_B.NBR_SUP_SOI|MCO_B.NBR_SUP_SRA|MCO_B.NBR_SUP_SRC|MCO_B.NBR_SUP_SSC|MCO_B.NBR_SUP_STF|MCO_B.PAS_LIT_DED|MCO_B.PLO_ACT|MCO_B.POI_NAI|MCO_B.RSS_NUM|MCO_B.SEJ_NBJ|MCO_B.SEJ_TYP|MCO_B.SOR_ANN|MCO_B.SOR_DES|MCO_B.SOR_MOD|MCO_B.SOR_MOI|MCO_B.SUP_ENT_DPA|MCO_B.SUP_ENT_DPC|MCO_B.SUP_ENT_HEM|MCO_B.SUP_HEM_HS|MCO_B.NBR_SUP_REP|MCO_B.AGE_GES|MCO_B.GHS_9510_ACT|MCO_B.GHS_9511_ACT|MCO_B.GHS_9512_ACT|MCO_B.GHS_9515_ACT|MCO_B.GHS_9524_ACT|MCO_B.SEQ_RUM|MCO_D.ASS_DGN|MCO_D.RSS_NUM|MCO_UM.DGN_PAL|MCO_UM.DGN_REL|MCO_UM.RSS_NUM|
@@ -30,7 +30,7 @@ Here it's MCO data
 +--------+--------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------+----------+-------+------------+----------+----------+----+-------------+-------------+-------------+-------------+-----------------+-------------+-----------------+-------------+-----------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-----------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-----------------+--------------------+--------------------+--------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+------------------+-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-----------------+-----------------+-----------------+----------------+-----------------+-------------+------------------+------------------+------------------+------------------+------------------+-------------+-------------+-------------+--------------+--------------+--------------+
 ```
 And this is data issued by
-`McoExtractor`
+`McoExtractor`.
 
 ```
 +--------------+--------------+--------------+--------------+-------+--------------+--------------+--------------+--------+--------+-----------+-----------+
@@ -48,7 +48,7 @@ And this is data issued by
 
 
 ```
-These are `had` data and its `estimateStayStartTime` fonction result.
+These are `had` raw data and its `estimateStayStartTime` fonction result.
 
 ```
 +----------+--------------+--------------+--------------+-------------------+-------------------+-----------+-----------+
@@ -71,6 +71,254 @@ These are `had` data and its `estimateStayStartTime` fonction result.
 |2010-12-01 00:00:00|2010|
 +-------------------+----+
 
+```
+# Events
+
+Some events datasets to show how they look.
+```
+
+Dataset[Event[Drug]]
+
++---------+--------+------------------------------------------------------------+----------+------+-------------------+----+
+|patientID|category|groupID                                                     |value     |weight|start              |end |
++---------+--------+------------------------------------------------------------+----------+------+-------------------+----+
+|patient  |drug    |MjAxNC0wOS0wMV8yMDE0LTA3LTE3XzFfMTdfMF8wMUM2NzMxMDBfMTc0OQ==|CITALOPRAM|2.0   |2014-01-08 00:00:00|null|
+|patient  |drug    |MjAxNC0wOS0wMV8yMDE0LTA3LTE3XzFfMTdfMF8wMUM2NzMxMDBfMTc0OQ==|ZOLPIDEM  |2.0   |2014-01-08 00:00:00|null|
+|patient  |drug    |MjAxNC0wOS0wMV8yMDE0LTA3LTE3XzFfMTdfMF8wMUM2NzMxMDBfMTc0OQ==|CITALOPRAM|2.0   |2014-03-12 00:00:00|null|
+|patient  |drug    |MjAxNC0wOS0wMV8yMDE0LTA3LTE3XzFfMTdfMF8wMUM2NzMxMDBfMTc0OQ==|ZOLPIDEM  |2.0   |2014-03-12 00:00:00|null|
+|patient  |drug    |MjAxNC0wOS0wMV8yMDE0LTA3LTE3XzFfMTdfMF8wMUM2NzMxMDBfMTc0OQ==|TIAPRIDE  |2.0   |2014-03-12 00:00:00|null|
++---------+--------+------------------------------------------------------------+----------+------+-------------------+----+
+
+Dataset[Event[DrugPrescription]] 
++---------+-----------------+------------------------------------------------------------+----------------------------+------+-------------------+----+
+|patientID|category         |groupID                                                     |value                       |weight|start              |end |
++---------+-----------------+------------------------------------------------------------+----------------------------+------+-------------------+----+
+|patient  |drug_prescription|MjAxNC0wOS0wMV8yMDE0LTA3LTE3XzFfMTdfMF8wMUM2NzMxMDBfMTc0OQ==|CITALOPRAM_ZOLPIDEM         |2.0   |2014-01-08 00:00:00|null|
+|patient  |drug_prescription|MjAxNC0wOS0wMV8yMDE0LTA3LTE3XzFfMTdfMF8wMUM2NzMxMDBfMTc0OQ==|CITALOPRAM_TIAPRIDE_ZOLPIDEM|2.0   |2014-03-12 00:00:00|null|
++---------+-----------------+------------------------------------------------------------+----------------------------+------+-------------------+----+
+
+
+Dataset[Event[FollowUp]]
++---------+---------+-------+----------+------+-------------------+-------------------+
+|patientID|category |groupID|value     |weight|start              |end                |
++---------+---------+-------+----------+------+-------------------+-------------------+
+|patient  |follow_up|NA     |any_reason|0.0   |2006-06-01 00:00:00|2020-12-31 00:00:00|
+|Patient_B|follow_up|NA     |any_reason|0.0   |2006-07-01 00:00:00|2006-07-01 00:00:00|
+|Patient_C|follow_up|NA     |any_reason|0.0   |2016-08-01 00:00:00|2009-12-31 00:00:00|
++---------+---------+-------+----------+------+-------------------+-------------------+
+
+Dataset[Event[Exposure]]
++---------+--------+-------+---------------+------+-------------------+-------------------+
+|patientID|category|groupID|value          |weight|start              |end                |
++---------+--------+-------+---------------+------+-------------------+-------------------+
+|patient  |exposure|NA     |Antidepresseurs|1.0   |2014-01-08 00:00:00|2014-06-07 00:00:00|
++---------+--------+-------+---------------+------+-------------------+-------------------+
+
+Dataset[TrackLossDate]
++---------+-------------------+
+|patientID|trackloss          |
++---------+-------------------+
+|Patient_A|2006-05-01 00:00:00|
+|Patient_B|2008-02-01 00:00:00|
+|Patient_C|2006-12-01 00:00:00|
+|Patient_D|2007-09-01 00:00:00|
++---------+-------------------+
+```
+# Patients
+
+A patient dataset.
+```
+
++----------+------+-------------------+-------------------+
+|patientID |gender|birthDate          |deathDate          |
++----------+------+-------------------+-------------------+
+|Patient_01|2     |1975-01-01 00:00:00|null               |
+|Patient_02|1     |1959-01-01 00:00:00|2009-03-13 00:00:00|
++----------+------+-------------------+-------------------+
+```
+# Transformer
+All the datasets that transform's fonction at FollowUpTransformer needs.
+
+```
+  def transform(
+    patients: Dataset[(Patient, Event[ObservationPeriod])],
+    dispensations: Dataset[Event[Molecule]],
+    outcomes: Dataset[Event[Outcome]],
+    tracklosses: Dataset[Event[Trackloss]]): Dataset[Event[FollowUp]]
+
+Dataset[(Patient, Event[ObservationPeriod])]
++--------------------------------------------------------+--------------------------------------------------------------------------------------+
+|_1                                                      |_2                                                                                    |
++--------------------------------------------------------+--------------------------------------------------------------------------------------+
+|[Regis, 1, 1989-10-01 00:00:00,]                        |[Regis, observation_period, NA, NA, 0.0, 2006-01-01 00:00:00, 2009-01-01 00:00:00]    |
+|[pika, 1, 1980-10-01 00:00:00, 2008-10-01 00:00:00]     |[pika, observation_period, NA, NA, 0.0, 2006-01-01 00:00:00, 2009-01-01 00:00:00]     |
+|[patient03, 1, 1980-10-01 00:00:00, 2010-10-01 00:00:00]|[patient03, observation_period, NA, NA, 0.0, 2006-01-01 00:00:00, 2009-02-01 00:00:00]|
++--------------------------------------------------------+--------------------------------------------------------------------------------------+
+
+Dataset[Event[Molecule]]
++---------+--------+-------+---------+------+-------------------+----+
+|patientID|category|groupID|value    |weight|start              |end |
++---------+--------+-------+---------+------+-------------------+----+
+|Regis    |molecule|NA     |doliprane|200.0 |2007-01-01 00:00:00|null|
+|Regis    |molecule|NA     |doliprane|200.0 |2007-02-01 00:00:00|null|
+|Regis    |molecule|NA     |doliprane|200.0 |2007-03-01 00:00:00|null|
+|pika     |molecule|NA     |doliprane|200.0 |2007-05-01 00:00:00|null|
+|patient03|molecule|NA     |doliprane|200.0 |2007-05-01 00:00:00|null|
++---------+--------+-------+---------+------+-------------------+----+
+
+
+Dataset[Event[Outcome]]
++---------+--------+-------+--------------+------+-------------------+----+
+|patientID|category|groupID|value         |weight|start              |end |
++---------+--------+-------+--------------+------+-------------------+----+
+|Regis    |outcome |NA     |bladder_cancer|0.0   |2007-09-01 00:00:00|null|
+|Regis    |outcome |NA     |bladder_cancer|0.0   |2008-04-01 00:00:00|null|
+|pika     |outcome |NA     |cancer        |0.0   |2010-01-01 00:00:00|null|
+|patient03|outcome |NA     |fall          |0.0   |2010-01-01 00:00:00|null|
++---------+--------+-------+--------------+------+-------------------+----+
+
+
+ Dataset[Event[Trackloss]]
++---------+---------+-------+---------+------+-------------------+----+
+|patientID|category |groupID|value    |weight|start              |end |
++---------+---------+-------+---------+------+-------------------+----+
+|Regis    |trackloss|NA     |trackloss|0.0   |2006-03-30 00:00:00|null|
+|pika     |trackloss|NA     |trackloss|0.0   |2006-03-30 00:00:00|null|
++---------+---------+-------+---------+------+-------------------+----+
+```
+and the issued result
+
+```
+Dataset[Event[FollowUp]] 
++---------+---------+-------+--------------+------+-------------------+-------------------+
+|patientID|category |groupID|value         |weight|start              |end                |
++---------+---------+-------+--------------+------+-------------------+-------------------+
+|Regis    |follow_up|NA     |Trackloss     |0.0   |2006-03-01 00:00:00|2006-03-30 00:00:00|
+|pika     |follow_up|NA     |Trackloss     |0.0   |2006-03-01 00:00:00|2006-03-30 00:00:00|
+|patient03|follow_up|NA     |ObservationEnd|0.0   |2006-03-01 00:00:00|2009-02-01 00:00:00|
++---------+---------+-------+--------------+------+-------------------+-------------------+
+
+
+```
+
+# Study
+
+The fall study issue is a Json with metadata value.
+```
+{
+  "class_name" : "fr.polytechnique.cmap.cnam.study.fall.FallMainTransform$",
+  "start_timestamp" : "2019-12-24T13:58:29Z",
+  "end_timestamp" : "2019-12-24T14:01:44Z",
+  "operations" : [ {
+    "name" : "IPP",
+    "inputs" : [ "DCIR" ],
+    "output_type" : "dispensations",
+    "output_path" : "/shared/Observapur/staging/cnam-423/IPP/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/IPP/patients"
+  }, {
+    "name" : "control_drugs_purchases",
+    "inputs" : [ "DCIR" ],
+    "output_type" : "dispensations",
+    "output_path" : "/shared/Observapur/staging/cnam-423/control_drugs_purchases/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/control_drugs_purchases/patients"
+  }, {
+    "name" : "acts",
+    "inputs" : [ "DCIR", "MCO", "MCO_CE" ],
+    "output_type" : "acts",
+    "output_path" : "/shared/Observapur/staging/cnam-423/acts/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/acts/patients"
+  }, {
+    "name" : "control_drugs_exposures",
+    "inputs" : [ "control_drugs_purchases", "follow_up" ],
+    "output_type" : "exposures",
+    "output_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/control_drugs_exposures/data",
+    "population_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/control_drugs_exposures/patients"
+  }, {
+    "name" : "diagnoses",
+    "inputs" : [ "MCO", "IR_IMB_R" ],
+    "output_type" : "diagnosis",
+    "output_path" : "/shared/Observapur/staging/cnam-423/diagnoses/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/diagnoses/patients"
+  }, {
+    "name" : "follow_up",
+    "inputs" : [ "extract_patients" ],
+    "output_type" : "events",
+    "output_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/follow_up/data",
+    "population_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/follow_up/patients"
+  }, {
+    "name" : "interactions",
+    "inputs" : [ "exposures" ],
+    "output_type" : "exposures",
+    "output_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/interactions/data",
+    "population_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/interactions/patients"
+  }, {
+    "name" : "exposures",
+    "inputs" : [ "drug_purchases" ],
+    "output_type" : "exposures",
+    "output_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/exposures/data",
+    "population_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/exposures/patients"
+  }, {
+    "name" : "liberal_acts",
+    "inputs" : [ "acts" ],
+    "output_type" : "acts",
+    "output_path" : "/shared/Observapur/staging/cnam-423/liberal_acts/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/liberal_acts/patients"
+  }, {
+    "name" : "filter_patients",
+    "inputs" : [ "drug_purchases", "extract_patients" ],
+    "output_type" : "patients",
+    "output_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/filter_patients/data",
+    "population_path" : ""
+  }, {
+    "name" : "HTA",
+    "inputs" : [ "DCIR" ],
+    "output_type" : "dispensations",
+    "output_path" : "/shared/Observapur/staging/cnam-423/HTA/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/HTA/patients"
+  }, {
+    "name" : "extract_hospital_stays",
+    "inputs" : [ "MCO" ],
+    "output_type" : "hospital stays",
+    "output_path" : "/shared/Observapur/staging/cnam-423/extract_hospital_stays/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/extract_hospital_stays/patients"
+  }, {
+    "name" : "extract_patients",
+    "inputs" : [ "DCIR", "MCO", "IR_BEN_R", "MCO_CE" ],
+    "output_type" : "patients",
+    "output_path" : "/shared/Observapur/staging/cnam-423/extract_patients/data",
+    "population_path" : ""
+  }, {
+    "name" : "drug_purchases",
+    "inputs" : [ "DCIR" ],
+    "output_type" : "dispensations",
+    "output_path" : "/shared/Observapur/staging/cnam-423/drug_purchases/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/drug_purchases/patients"
+  }, {
+    "name" : "epileptics",
+    "inputs" : [ "MCO", "IMB" ],
+    "output_type" : "diagnosis",
+    "output_path" : "/shared/Observapur/staging/cnam-423/epileptics/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/epileptics/patients"
+  }, {
+    "name" : "fractures",
+    "inputs" : [ "acts" ],
+    "output_type" : "outcomes",
+    "output_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/fractures/data",
+    "population_path" : "/shared/Observapur/staging/CNAM-423/2019-12-24/PC=30-GC=90-SD=0-ED=15-IL=2/fractures/patients"
+  }, {
+    "name" : "opioids",
+    "inputs" : [ "DCIR" ],
+    "output_type" : "dispensations",
+    "output_path" : "/shared/Observapur/staging/cnam-423/opioids/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/opioids/patients"
+  }, {
+    "name" : "cardiac",
+    "inputs" : [ "DCIR" ],
+    "output_type" : "dispensations",
+    "output_path" : "/shared/Observapur/staging/cnam-423/cardiac/data",
+    "population_path" : "/shared/Observapur/staging/cnam-423/cardiac/patients"
+  } ]
+}
 ```
 
 
