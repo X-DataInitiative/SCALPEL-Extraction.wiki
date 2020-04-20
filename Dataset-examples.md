@@ -73,13 +73,23 @@ and once passed trough [Had](https://github.com/X-DataInitiative/SCALPEL-Extract
 +---------+-----------------+----------------------+----------------------+------+-------------------+-------------------+
 
 ```
+# Patients
 
+Starting with a set of sources
+```
+ val sources = new Sources(
+      dcir = Some(dcirDf),
+      mco = Some(mcoDf),
+      irBen = Some(irBenDf),
+      mcoCe = Some(mcoceDf),
+      ssr = Some(ssrDf))
+```
  it issues a `patient` dataset from extract method in [Patients](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/master/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/patients/Patients.scala) extractor.
 
 
 ```
 
-
+dcir
 +----------+-----------+-----------+-----------+-------------------+-------------------+
 |NUM_ENQ   |BEN_SEX_COD|BEN_AMA_COD|BEN_NAI_ANN|EXE_SOI_DTD        |BEN_DCD_DTE        |
 +----------+-----------+-----------+-----------+-------------------+-------------------+
@@ -92,7 +102,7 @@ and once passed trough [Had](https://github.com/X-DataInitiative/SCALPEL-Extract
 |Patient_04|1          |51         |1966       |2006-02-05 00:00:00|null               |
 |Patient_04|2          |51         |1966       |2006-03-05 00:00:00|null               |
 +----------+-----------+-----------+-----------+-------------------+-------------------+
-
+mco
 +----------+--------------+-------+-------+
 |NUM_ENQ   |MCO_B__SOR_MOD|SOR_MOI|SOR_ANN|
 +----------+--------------+-------+-------+
@@ -101,14 +111,14 @@ and once passed trough [Had](https://github.com/X-DataInitiative/SCALPEL-Extract
 |Patient_03|9             |4      |1980   |
 |Patient_04|3             |5      |1995   |
 +----------+--------------+-------+-------+
-
+ssr
 +--------------+
 |SSR_C__NUM_ENQ|
 +--------------+
 |Patient_01    |
 |Patient_05    |
 +--------------+
-
+irBen
 +----------+-----------+-----------+-----------+-------------------+
 |NUM_ENQ   |BEN_SEX_COD|BEN_NAI_MOI|BEN_NAI_ANN|BEN_DCD_DTE        |
 +----------+-----------+-----------+-----------+-------------------+
@@ -119,7 +129,7 @@ and once passed trough [Had](https://github.com/X-DataInitiative/SCALPEL-Extract
 |Patient_05|1          |4          |1935       |2008-03-13 00:00:00|
 |Patient_06|1          |8          |1920       |1980-08-01 00:00:00|
 +----------+-----------+-----------+-----------+-------------------+
-
+mcoce
 +----------+------------------+------------------+-------------------+
 |NUM_ENQ   |MCO_FASTC__COD_SEX|MCO_FASTC__AGE_ANN|EXE_SOI_DTD        |
 +----------+------------------+------------------+-------------------+
@@ -136,6 +146,7 @@ and once passed trough [Had](https://github.com/X-DataInitiative/SCALPEL-Extract
 |Patient_01|1                 |69                |2014-09-26 00:00:00|
 +----------+------------------+------------------+-------------------+
 
+Patients
 +----------+------+-------------------+-------------------+
 |patientID |gender|birthDate          |deathDate          |
 +----------+------+-------------------+-------------------+
@@ -201,17 +212,7 @@ Dataset[TrackLossDate]
 |Patient_D|2007-09-01 00:00:00|
 +---------+-------------------+
 ```
-# Patients
 
-Starting with a set of sources
-```
- val sources = new Sources(
-      dcir = Some(dcirDf),
-      mco = Some(mcoDf),
-      irBen = Some(irBenDf),
-      mcoCe = Some(mcoceDf),
-      ssr = Some(ssrDf))
-```
 
 # [Transformer](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Transformer)
 All the datasets that transform's fonction at FollowUpTransformer needs.
