@@ -5,3 +5,4 @@ In this section we explain all kind of elements inside Scalpel/Extraction, these
 - [Transformer](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Transformer)
 - [Studies](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Studies)
 - [How are linked](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/How-are-linked-the-elements)
+- [Data examples](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Dataset-examples)
