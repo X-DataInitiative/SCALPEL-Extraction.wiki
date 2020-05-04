@@ -1,7 +1,7 @@
 # DCIR Events
 The following describes all the available to extractions Events from DCIR table in SNDS. The link in the title redirects to the implementation of the Extractor. You can call that Extractor to get the Event.
 
-## [CCAM Act in DCIR](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/acts/DcirMedicalActExtractor.scala#L67)
+## [CCAM Act in DCIR](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/events/acts/DcirMedicalActExtractor.scala#L84)
 Values are coded in [CCAM](https://documentation-snds.health-data-hub.fr/glossaire/ccam.html) coding system.
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
@@ -17,20 +17,20 @@ The `groupID` carries the information about the type of the institution where th
 6. unknown_source.
 
 Here how to get them from DCIR.
-1. if PRS_PPU_SEC from ER_ETE_F is equal to 1, then groupID = Liberal.
+1. if PRS_PPU_SEC from ER_ETE_F is equal to 1, then groupID = public_ambulatory.
 2. Else
 - if ETE_GHS_NUM from ER_ETE_F is null, then groupID = Liberal.
 - else:
     * if ETE_GHS_NUM from ER_ETE_F is 0 and ETE_TYP_COD is one of : (4, 5, 6, 7), then groupID = private_ambulatory.
     * else unknown_source.
 
-## [Biological Act in DCIR](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/acts/DcirMedicalActExtractor.scala#L78)
+## [Biological Act in DCIR](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/events/acts/DcirMedicalActExtractor.scala#L95)
 
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
 | Mapping               | NUM_ENQ from ER_PRS_F| dcir_act|Look to the groupID section|BIO_PRS_IDE from ER_BIO_F| 1.0 (non used)|EXE_SOI_DTD from ER_PRS_F| null(non used)
 
-## [Drug Delivery in DCIR](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/acts/DcirMedicalActExtractor.scala#L78)
+## [Drug Delivery in DCIR](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/events/drugs/DrugExtractor.scala#L14)
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
 | Mapping               | NUM_ENQ from ER_PRS_F| drug_purchase|prescription id|drug id| 1.0 for small box, 2.0 for big box|EXE_SOI_DTD from ER_PRS_F| null(non used)
@@ -63,12 +63,12 @@ String concatenation of the following, in that order, seperated by `_`:
 
 ## Practitioner Claim Speciality
 Get the speciality of the practionner for the delivered act.
-### [Medical practionner](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/b197f52429a561ca1450b5765e60d349a332cd2c/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/prestations/PractitionerClaimSpecialityExtractor.scala#L19)
+### [Medical practionner](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/events/prestations/PractitionerClaimSpecialityExtractor.scala#L42)
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
 | Mapping               | NUM_ENQ from ER_PRS_F| medical_practitioner_claim|PFS_EXE_NUM from ER_PRS_F|PSE_SPE_COD from ER_PRS_F| 1.0 (non used)|EXE_SOI_DTD from ER_PRS_F, or FLX_DIS_DTD from ER_PRS_F if previous is null| null(non used)
 
-### [Non medical practionner](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/prestations/PractitionerClaimSpecialityExtractor.scala#L48)
+### [Non medical practionner](https://github.com/X-DataInitiative/SCALPEL-Extraction/blob/develop/src/main/scala/fr/polytechnique/cmap/cnam/etl/extractors/events/prestations/PractitionerClaimSpecialityExtractor.scala#L54)
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
 | Mapping               | NUM_ENQ from ER_PRS_F| non_medical_practitioner_claim|PFS_EXE_NUM from ER_PRS_F|PSE_ACT_NAT from ER_PRS_F| 1.0 (non used)|EXE_SOI_DTD from ER_PRS_F, or FLX_DIS_DTD from ER_PRS_F if previous is null| null(non used)
