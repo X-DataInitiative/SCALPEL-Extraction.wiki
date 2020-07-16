@@ -61,6 +61,9 @@ being in May of the year found
 Minimum of deathDate for each patient when SOR_MOD = 9 (deathCode)
 
 ## Table final of Patients
+
+Before add MCO_CE : Filter birthDate != null, -1, 0, 1, 1600 
+
 | Patient field           | PatientID     | gender     | birthDate      | deathDate        |
 | --------------------- | ------------- | -------------|------------- |------------- |
 | Mapping               | DCIR if null IR_BEN_R if null MCO if null MCO_CE | IR_BEN_R if null DCIR if null MCO_CE | IR_BEN_R if null DCIR if null MCO_CE | IR_BEN_R if null DCIR if null MCO if null MCO_CE |
