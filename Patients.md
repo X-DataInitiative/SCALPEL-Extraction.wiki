@@ -65,6 +65,6 @@ Minimum of deathDate for each patient when SOR_MOD = 9 (deathCode)
 | --------------------- | ------------- | -------------|------------- |------------- |
 | Mapping               | DCIR if null IR_BEN_R if null MCO if null MCO_CE | IR_BEN_R if null DCIR if null MCO_CE | IR_BEN_R if null DCIR if null MCO_CE | IR_BEN_R if null DCIR if null MCO if null MCO_CE |
 
-
+Filter : PatientID =! null and gender != null and birthDate != null
 
 
