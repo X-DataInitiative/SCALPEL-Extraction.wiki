@@ -58,4 +58,4 @@ being in May of the year found
 | Mapping               | NUM_ENQ from HAD_C| null | null | SOR_MOI-SOR_ANN from HAD_B |
 
 #### deathDate algorithm
-Minimum of deathDate for each patient
+Minimum of deathDate for each patient when SOR_MOD = 9 (deathCode)
