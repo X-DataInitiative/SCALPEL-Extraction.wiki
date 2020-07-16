@@ -59,3 +59,12 @@ being in May of the year found
 
 #### deathDate algorithm
 Minimum of deathDate for each patient when SOR_MOD = 9 (deathCode)
+
+## Table final of Patients
+| Patient field           | PatientID     | gender     | birthDate      | deathDate        |
+| --------------------- | ------------- | -------------|------------- |------------- |
+| Mapping               | DCIR if null IR_BEN_R if null MCO if null MCO_CE | IR_BEN_R if null DCIR if null MCO_CE | IR_BEN_R if null DCIR if null MCO_CE | IR_BEN_R if null DCIR if null MCO if null MCO_CE |
+
+
+
+
