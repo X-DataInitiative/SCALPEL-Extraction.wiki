@@ -7,7 +7,7 @@ The following describes all the available to extractions Patients.
 | Mapping               | NUM_ENQ from ER_PRS_F| BEN_SEX_COD from ER_PRS_F | BEN_NAI_ANN from ER_PRS_F | BEN_DCD_DTE from ER_PRS_F |
 
 #### gender algorithm
-The average rounded up of genders for each patient
+The average rounded up of genders for each patient (gender =! 9)
 
 #### birthDate algorithm
 After selecting the data, the next step is to group by patientId and age, because we need to estimate the birthDate and we use min(eventDate) and max(eventDate) for each age to achieve that.
@@ -18,7 +18,7 @@ another event happened on Jun/2010, we calculate the mean and estimate his birth
 being in May of the year found
 
 #### deathDate algorithm
-Minimum of deathDate for each patient
+Minimum of deathDate for each patient (gender =! 9)
 
 ## Patients in IR_BEN_R
 | Patient field           | PatientID     | gender     | birthDate      | deathDate        |
@@ -42,7 +42,7 @@ Minimum of deathDate for each patient when SOR_MOD = 9 (deathCode)
 | Mapping               | NUM_ENQ from MCO_CSTC | COD_SEX from MCO_FASTC | EXE_SOI_DTD - AGE_ANN from MCO_FASTC | null |
 
 #### gender algorithm
-The average rounded up of genders for each patient
+The average rounded up of genders for each patient (gender =! 9)
 
 #### birthDate algorithm
 After selecting the data, the next step is to group by patientId and age, because we need to estimate the birthDate and we use min(eventDate) and max(eventDate) for each age to achieve that.
