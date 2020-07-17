@@ -88,8 +88,6 @@ Filter birthDate != {null, -1, 0, 1, 1600}
 | --------------------- | ------------- | -------------|------------- |------------- |
 | Mapping               | DCIR -> IR_BEN_R -> MCO | IR_BEN_R -> DCIR | IR_BEN_R -> DCIR | IR_BEN_R -> DCIR -> MCO |
 
-Filter : PatientID =! null and gender != null and birthDate != null
-
 ## Table final of Patients with MCO_CE
 
 This table is obtained after joining the table as noted above with Patients in MCO_CE.  
