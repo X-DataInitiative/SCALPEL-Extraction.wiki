@@ -83,6 +83,7 @@ Minimum of deathDate for each patient when SOR_MOD = 9 (deathCode)
 
 This table is obtained after joining Patients in IR_BEN_R with Patients in MCO with Patients in DCIR.  
 Filter birthDate != {null, -1, 0, 1, 1600}
+Filter deathDate >= birthDate
 
 | Patient field           | PatientID     | gender     | birthDate      | deathDate        |
 | --------------------- | ------------- | -------------|------------- |------------- |
