@@ -3,6 +3,15 @@ The following section details every transformers, the list of ready to transform
 # Patients Transformer
 This transformer provides filter patients by age, gender and death date.
 
+# ObservationPeriod Transformer
+It takes the events dataset and apply the following algorithm:
+* 1. Filter by category equal to "molecule" and start date before of study start date.
+* 2. Calculate the min of start date
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | observation_period | "NA" | "NA" | 0.0 | start | studyEnd
+
 # Trackloss Transformer
 This transformer provides have events which take place after observation period.
 
