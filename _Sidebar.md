@@ -10,3 +10,4 @@
 * [IR IMB R](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/IR_IMB_R-Events)
 - Section Two: [Extraction Elements](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Extraction-Elements)
 - Section Three: [Patients Mapping](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Patients)
+- Section Four: [Transformers](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/Transformers)
