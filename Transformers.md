@@ -1,4 +1,4 @@
-The following section details every transformers, the list of ready to be transformed Events from them.
+The following section details every transformers, the list of ready to transform Events.
 
 # Patients Transformer
 This transformer provides filter patients by age, gender and death date.
