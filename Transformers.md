@@ -33,3 +33,19 @@ This transformer provides have NaiveBladderCancer events. It takes as input Diag
 
 It's a naive_bladder_cancer event if : 
 * value = "C67"  
+
+# NarrowBladderCancer Transformer
+This transformer provides have NaiveBladderCancer events. It takes as input Diagnosis Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | outcome | "NA" | narrow_bladder_cancer | 0.0 | start (ENT_DAT from MCO_C) | null(non used)
+
+It's a narrow_bladder_cancer event if : 
+* For a patient and his hospital stay, all events have the same start dates.  
+and
+* (category = mco_main_diagnosis and value = "C67") or (category = mco_linked_diagnosis and value = "C67")  or (for the same patientID and the same hospital stay, there are one event with category = mco_associated_diagnosis and value = "C67" and another event with category = (mco_main_diagnosis  or mco_linked_diagnosis= and value = "C77" or "C78" or "C79".  
+and for the same patientID and the same hospital stay, there are one event with
+  * (category = mco_cim10_act and value = ("Z511" or "Z510")) or (category = mco_ccam_act and value is in the list of codes).  
+or
+  * category = dcir_act and value is in list of codes and start of this event is between start of the hospital stay - 3 months and start of the hospital stay + 3 months).
