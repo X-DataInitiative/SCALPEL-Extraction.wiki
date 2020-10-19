@@ -11,9 +11,25 @@ This transformer provides have events which take place after observation period.
 | Mapping               | patientID | trackloss | "NA" | trackloss | 0.0 | start + 2 months | null(non used)
 
 # BroadBladderCancer Transformer
-This transformer provides have BroadBladderCancer events.
+This transformer provides have BroadBladderCancer events. It takes as input Diagnosis Events.
 
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
 | Mapping               | patientID | outcome | "NA" | broad_bladder_cancer | 0.0 | start (ENT_DAT from MCO_C) | null(non used)
 
+It's a broad_bladder_cancer event if : 
+* category = (mco_main_diagnosis or mco_linked_diagnosis or had_main_diagnosis or ssr_main_diagnosis or ssr_associated_diagnosis or ssr_linked_diagnosis) and value = "C67"  
+or
+* for the group (patientID, Concatenation of ETA_NUM+RSA_NUM+SOR_ANN from MCO_C, ENT_DAT from MCO_C) : 
+  * There is an event with category != (mco_main_diagnosis and mco_linked_diagnosis and had_main_diagnosis and ssr_main_diagnosis and ssr_associated_diagnosis and ssr_linked_diagnosis) and category = mco_associated_diagnosis and value = "C67" 
+  * And an another event with category = (mco_main_diagnosis or mco_linked_diagnosis) and value = "C77" or "C78" or "C79"
+
+# NaiveBladderCancer Transformer
+This transformer provides have NaiveBladderCancer events. It takes as input Diagnosis Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | outcome | "NA" | naive_bladder_cancer | 0.0 | start (ENT_DAT from MCO_C) | null(non used)
+
+It's a naive_bladder_cancer event if : 
+* value = "C67"  
