@@ -33,6 +33,18 @@ It applies the following algorithm for each patient :
   * If two reasons are the same date, Death is the first option, if Death is not present, the second one is Trackloss and the third option is ObservationEnd.    
 * For startDate, it calculates minimum of ObservationPeriodStart + delayMonths.
 
+# Exposure Transformer
+This transformer provides have exposures. It takes as input FollowUp and Drug Delivery Events cf DCIR Events(https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/DCIR-Events).
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | exposure | prescription id | drug id | 1.0 | start | end
+
+It applies the following algorithm for each patient :
+* For startDate, it makes Exposure start as earliest as FollowUp start.  
+Furthermore, startDate of drug_purchase + purchaseWindow is after or equal startDate of the last drug purchase.
+* For endDate, it makes Exposure end as latest as FollowUp end.
+
 # BroadBladderCancer Transformer
 This transformer provides have BroadBladderCancer events. It takes as input Diagnosis Events.
 
@@ -55,7 +67,7 @@ This transformer provides have NaiveBladderCancer events. It takes as input Diag
 | Mapping               | patientID | outcome | "NA" | naive_bladder_cancer | 0.0 | start (ENT_DAT from MCO_C) | null(non used)
 
 It's a naive_bladder_cancer event if : 
-* value = "C67"  
+* diagnosis(DGN) = "C67"  
 
 # NarrowBladderCancer Transformer
 This transformer provides have NaiveBladderCancer events. It takes as input Diagnosis Events.
