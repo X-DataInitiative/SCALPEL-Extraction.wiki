@@ -34,7 +34,7 @@ It applies the following algorithm for each patient :
 * For startDate, it calculates minimum of ObservationPeriodStart + delayMonths.
 
 # Exposure Transformer
-This transformer provides have exposures. It takes as input FollowUp and Drug Delivery Events cf DCIR Events (https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/DCIR-Events).
+This transformer provides have exposures. It takes as input FollowUp and Drug Delivery Events. cf [DCIR Events](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/DCIR-Events)
 
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
