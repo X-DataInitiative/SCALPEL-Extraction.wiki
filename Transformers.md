@@ -19,6 +19,20 @@ This transformer provides have events which take place after observation period.
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
 | Mapping               | patientID | trackloss | "NA" | trackloss | 0.0 | start + 2 months | null(non used)
 
+# FollowUp Transformer
+This transformer provides have follow up events. It takes as input Patients, ObservationPeriod Events and Trackloss Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | follow_up | "NA" | endReason (death or trackloss or observationEnd) | 0.0 | start | end
+
+It applies the following algorithm for each patient :
+* For endReason, it compares the DeathDate with TracklossDate and ObservationPeriodEnd,
+  * If they are different, it takes min date (end) with the corresponding reason.
+  * If they are the same, then compare the end reasons to return the correct according to priority.
+  * If two reasons are the same date, Death is the first option, if Death is not present, the second one is Trackloss and the third option is ObservationEnd.    
+* For startDate, it calculates minimum of ObservationPeriodStart + delayMonths.
+
 # BroadBladderCancer Transformer
 This transformer provides have BroadBladderCancer events. It takes as input Diagnosis Events.
 
