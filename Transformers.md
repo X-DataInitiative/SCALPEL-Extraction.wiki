@@ -80,7 +80,56 @@ It's a narrow_bladder_cancer event if :
 * For a patient and his hospital stay, all events have the same start dates.  
 and
 * (category = mco_main_diagnosis and value = "C67") or (category = mco_linked_diagnosis and value = "C67")  or (for the same patientID and the same hospital stay, there are one event with category = mco_associated_diagnosis and value = "C67" and another event with category = (mco_main_diagnosis  or mco_linked_diagnosis= and value = "C77" or "C78" or "C79".  
-and for the same patientID and the same hospital stay, there are one event with
+and for the same patientID and the same hospital stay, there is another event with
   * (category = mco_cim10_act and value = ("Z511" or "Z510")) or (category = mco_ccam_act and value is in the list of codes).  
 or
   * category = dcir_act and value is in list of codes and start of this event is between start of the hospital stay - 3 months and start of the hospital stay + 3 months).
+
+# Infarctus Transformer
+This transformer provides have Infarctus events. It takes as input Diagnosis Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | outcome | "NA" | infarctus | 0.0 | startDate | null(non used)
+
+It's a infarctus event if : 
+* diagnosis(DGN) is in the list of infarctus Diagnosis Codes.  
+
+# HeartFailure Transformer
+This transformer provides have Heart Failure events. It takes as input Diagnosis Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | outcome | "NA" | heart_failure | 0.0 | startDate | null(non used)
+
+For each patient and each hospital stay, it's a heart failure event if : 
+* category = mco_main_diagnosis and value = "I50".  
+or
+* category = mco_main_diagnosis and value is in the list of Heart Complication codes and there is another event with same patientID and same hospitalstay with category = mco_linked_diagnosis or mco_associated_diagnosis and value = "I50"
+
+# DrugPrescription Transformer
+This transformer provides have Drug Prescription events. It takes as input Drug Delivery Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | drug_prescription | prescription id | Concatenation of the passed Drugs | weight | start | null(non used)
+
+For the same prescriptionID, patientID and startDate, value is concatenation of the values of the passed Drugs (ex: value = drug1_drug2).
+
+# FallStudyFollowUps Transformer
+This transformer provides have Drug Prescription events. It takes as input Patients. It's a variant of FollowUp Transformer.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | follow_up | "NA" | endReason (death or study_end) | 0.0 | studyStart + startDelay(months)| end(deathDate or studyEnd)
+
+The endReason of FallStudyFollowUps Transformer is different from endReason of FollowUp Transformer.
+
+# LiberalActs Transformer
+This transformer provides have liberal acts events. It takes as input Medical Acts Events of DCIR. cf [DCIR Events](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/DCIR-Events)
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | category | liberal | value | weight | start | end
+
+It filters Medical Acts Events which groupID = liberal.
