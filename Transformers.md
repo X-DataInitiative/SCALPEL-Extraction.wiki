@@ -125,11 +125,68 @@ This transformer provides have Drug Prescription events. It takes as input Patie
 
 The endReason of FallStudyFollowUps Transformer is different from endReason of FollowUp Transformer.
 
+# NLevelInteraction Transformer
+This transformer provides have Interaction events. It takes as input Exposure Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | "interaction" | "NA" | Concatenation of the passed Drugs | Number of drugs | Period Start | Period End
+
+The value is concatenation of the values of the passed Drugs (ex: value = drug1_drug2).
+
 # LiberalActs Transformer
 This transformer provides have liberal acts events. It takes as input Medical Acts Events of DCIR. cf [DCIR Events](https://github.com/X-DataInitiative/SCALPEL-Extraction/wiki/DCIR-Events)
 
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
-| Mapping               | patientID | category | liberal | value | weight | start | end
+| Mapping               | patientID | category | "liberal" | value | weight | start | end
 
-It filters Medical Acts Events which groupID = liberal.
+It filters Medical Acts Events which groupID = liberal and value is not in the list of CCAM Exceptions Codes.
+
+# Fractures Transformers
+This transformer provides have fractures events. It combines four transformers listed below.
+
+## Hospitalized Fractures Transformers
+This transformer provides have hospitalized fractures events. It takes as input Medical Acts Events, Diagnosis Events and Hospital Stay Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | "outcome" | fracture site | "hospitalized_fall" | severity | start | null(not used)
+
+Fracture Site is determined by diagnosis code.  
+The algorithm of severity is :   
+1 if the patient was not hospitalized.   
+2 if the patient had a hospitalization without surgery.  
+3 if the patient had a hospitalization and a surgery for fracture.   
+4 if the patient is died after hospitalization. 
+
+## Liberal Fractures Transformers
+This transformer provides have liberal fractures events.  It takes as input Liberal Act Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | "outcome" | fracture site | "liberal" | 1.0 | start | null(not used)
+
+Fracture Site is determined by diagnosis code.   
+
+## Public Ambulatory Fractures Transformers
+This transformer provides have public ambulatory fractures events. It takes as input Medical Act Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | "outcome" | fracture site | "public_ambulatory_fall" | 1.0 | start | null(not used)
+
+It filters category = "mco_ce_act" and diagnosis code is not in the list of Non Hospitalized Fractures Ccam Codes.  
+Fracture Site is determined by diagnosis code.  
+
+## Private Ambulatory Fractures Transformers
+This transformer provides have private ambulatory fractures events. It takes as input Medical Act Events.
+
+| Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
+| --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
+| Mapping               | patientID | "outcome" | fracture site | "private_ambulatory_fall" | 1.0 | start | null(not used)
+
+It filters groupID = "private_ambulatory" and diagnosis code is not in the list of Non Hospitalized Fractures Ccam Codes.  
+Fracture Site is determined by diagnosis code. 
+
+
