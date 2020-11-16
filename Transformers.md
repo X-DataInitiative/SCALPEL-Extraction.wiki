@@ -5,8 +5,8 @@ This transformer provides filter patients by age, gender and death date.
 
 # ObservationPeriod Transformer
 It takes the events dataset and apply the following algorithm:
-* 1. Filter by category equal to "molecule" and start date before of study start date.
-* 2. Calculate the min of start date
+* 1. Filter by category equal to "molecule" and start date of the event is before of start date of the study.
+* 2. Calculate the min of start date of events for each patient.
 
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
@@ -17,7 +17,7 @@ This transformer provides have events which take place after observation period.
 
 | Event field           | PatientID     | category     | groupID      | value        | weight     | start       | end       |
 | --------------------- | ------------- | -------------|------------- |------------- |------------|-------------|-------------| 
-| Mapping               | patientID | trackloss | "NA" | trackloss | 0.0 | start + 2 months | null(non used)
+| Mapping               | patientID | trackloss | "NA" | trackloss | 0.0 | start + tracklossMonthDelay (by default : 2 months) | null(non used)
 
 # FollowUp Transformer
 This transformer provides have follow up events. It takes as input Patients, ObservationPeriod Events and Trackloss Events.
@@ -28,7 +28,7 @@ This transformer provides have follow up events. It takes as input Patients, Obs
 
 It applies the following algorithm for each patient :
 * For endReason, it compares the DeathDate with TracklossDate and ObservationPeriodEnd,
-  * If they are different, it takes min date (end) with the corresponding reason.
+  * If dates are different, it takes min date (end) with the corresponding reason.
   * If they are the same, then compare the end reasons to return the correct according to priority.
   * If two reasons are the same date, Death is the first option, if Death is not present, the second one is Trackloss and the third option is ObservationEnd.    
 * For startDate, it calculates minimum of ObservationPeriodStart + delayMonths.
